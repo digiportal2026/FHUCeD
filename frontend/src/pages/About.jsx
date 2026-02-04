@@ -1,7 +1,6 @@
 import { Card, CardContent } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
 import { Users, MapPin, Calendar, Award } from 'lucide-react';
-import { founders, milestones } from '../data/content';
 
 const About = () => {
   return (
@@ -47,11 +46,7 @@ const About = () => {
               </div>
             </div>
             <div className="relative">
-              <img
-                src="https://images.unsplash.com/photo-1656759399138-e125641cc42d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxmcmllbmRzJTIwdG9hc3RpbmclMjBjaWRlciUyMHB1YnxlbnwwfHx8fDE3NzAyMDk5NDZ8MA&ixlib=rb-4.1.0&q=85"
-                alt="Friends in a pub"
-                className="rounded-lg shadow-warm-lg"
-              />
+              <img src="https://images.unsplash.com/photo-1656759399138-e125641cc42d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxmcmllbmRzJTIwdG9hc3RpbmclMjBjaWRlciUyMHB1YnxlbnwwfHx8fDE3NzAyMDk5NDZ8MA&ixlib=rb-4.1.0&q=85" alt="Friends in a pub" className="rounded-lg shadow-warm-lg" />
               <div className="absolute -bottom-4 -right-4 bg-card p-4 rounded-lg shadow-warm border border-border">
                 <div className="flex items-center gap-3">
                   <MapPin className="w-5 h-5 text-primary" />
@@ -105,23 +100,10 @@ const About = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            {founders.map((founder, index) => (
-              <Card key={founder.name} data-testid={`founder-${index}`} className="bg-card hover:shadow-warm transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-start gap-4">
-                    <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
-                      <span className="text-2xl font-bold text-primary">{founder.name.charAt(0)}</span>
-                    </div>
-                    <div>
-                      <h3 className="text-lg font-bold text-foreground">{founder.name}</h3>
-                      <Badge variant="secondary" className="mt-1 mb-3">{founder.role}</Badge>
-                      <p className="text-sm text-muted-foreground mb-3">{founder.bio}</p>
-                      <p className="text-xs text-primary italic">Fun fact: {founder.fact}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+            <FounderCard name='Gerald "Gerry" Whitmore' role="Founding Chairman" bio="A retired solicitor from Winchester with a passion for heritage apple varieties. His first taste of curry in Southampton, 1973, created a parallel obsession." fact="Has visited over 200 curry houses across the UK" />
+            <FounderCard name="Priya Sharma-Collins" role="Vice Chair & Curry Correspondent" bio="Born in Leeds to Gujarati parents, Priya grew up with her grandmother's cooking before marrying a Hampshire farmer." fact="Can identify 47 regional curry styles blindfolded" />
+            <FounderCard name='Robert "Bob" Tanner' role="Orchard Liaison" bio="A third-generation cider maker from Bishop's Waltham. His family has produced cider since 1892." fact="His orchard contains 23 heritage apple varieties" />
+            <FounderCard name="Margaret Chen" role="Secretary & Events Coordinator" bio="Former food writer for the Hampshire Chronicle. She joined after writing a sceptical article about FHUCeD's claims." fact='Authored "The Hampshire Curry Map" guide' />
           </div>
         </div>
       </section>
@@ -137,15 +119,13 @@ const About = () => {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {milestones.map((milestone) => (
-              <Card key={milestone.year} data-testid={`milestone-${milestone.year}`} className="bg-card">
-                <CardContent className="p-6">
-                  <Badge className="mb-3">{milestone.year}</Badge>
-                  <h3 className="text-lg font-bold text-foreground mb-2">{milestone.title}</h3>
-                  <p className="text-sm text-muted-foreground">{milestone.desc}</p>
-                </CardContent>
-              </Card>
-            ))}
+            <MilestoneCard year="2019" title="The Crown Inn Revelation" desc="Three friends discover cider and curry pairing magic over Sunday lunch in Wickham." />
+            <MilestoneCard year="2020" title="First Official Tasting" desc="FHUCeD holds its first formal tasting event — outdoors, socially distanced." />
+            <MilestoneCard year="2021" title="The Pairing Principles" desc="After systematic research, the Union codifies its four pairing principles." />
+            <MilestoneCard year="2022" title="Hampshire Curry Trail" desc="FHUCeD partners with local curry houses to create the Hampshire Curry Trail." />
+            <MilestoneCard year="2023" title="BBC Radio Solent Feature" desc="Media attention with a feature on local radio. Membership doubles." />
+            <MilestoneCard year="2024" title="First Annual Festival" desc="Inaugural FHUCeD Festival in Wickham Square. 400 attendees." />
+            <MilestoneCard year="2025" title="UK-Wide Recognition" desc="Membership passes 200. Regional chapters forming across the UK." />
           </div>
         </div>
       </section>
@@ -188,5 +168,33 @@ const About = () => {
     </div>
   );
 };
+
+const FounderCard = ({ name, role, bio, fact }) => (
+  <Card className="bg-card hover:shadow-warm transition-shadow">
+    <CardContent className="p-6">
+      <div className="flex items-start gap-4">
+        <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+          <span className="text-2xl font-bold text-primary">{name.charAt(0)}</span>
+        </div>
+        <div>
+          <h3 className="text-lg font-bold text-foreground">{name}</h3>
+          <Badge variant="secondary" className="mt-1 mb-3">{role}</Badge>
+          <p className="text-sm text-muted-foreground mb-3">{bio}</p>
+          <p className="text-xs text-primary italic">Fun fact: {fact}</p>
+        </div>
+      </div>
+    </CardContent>
+  </Card>
+);
+
+const MilestoneCard = ({ year, title, desc }) => (
+  <Card data-testid={`milestone-${year}`} className="bg-card">
+    <CardContent className="p-6">
+      <Badge className="mb-3">{year}</Badge>
+      <h3 className="text-lg font-bold text-foreground mb-2">{title}</h3>
+      <p className="text-sm text-muted-foreground">{desc}</p>
+    </CardContent>
+  </Card>
+);
 
 export default About;
