@@ -1,0 +1,134 @@
+{
+  "identity": {
+    "name": "Five Hides Union of Cider Drinkers (FHUCeD)",
+    "tone": "Warm, Rustic, Authentic, Traditional yet Fusion",
+    "archetype": "Organic & Earthy (The Rustic Pub)"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Playfair Display, serif",
+      "weights": ["400", "700"],
+      "usage": "All section titles, hero text, and major calls to action."
+    },
+    "body": {
+      "font_family": "Inter, sans-serif",
+      "weights": ["400", "500", "600"],
+      "usage": "Paragraphs, navigation, buttons, and data displays."
+    },
+    "accents": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Tasting notes stats, technical cider metrics."
+    }
+  },
+  "colors": {
+    "light": {
+      "background": "#FDFBF7",
+      "foreground": "#292524",
+      "card": "#FFFFFF",
+      "card_foreground": "#292524",
+      "primary": "#D97706",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#78350F",
+      "secondary_foreground": "#FFFFFF",
+      "muted": "#F5F5F4",
+      "muted_foreground": "#78716C",
+      "accent": "#FEF3C7",
+      "accent_foreground": "#92400E",
+      "border": "#E7E5E4"
+    },
+    "dark": {
+      "background": "#1C1917",
+      "foreground": "#FAFAF9",
+      "card": "#292524",
+      "card_foreground": "#FAFAF9",
+      "primary": "#F59E0B",
+      "primary_foreground": "#000000",
+      "secondary": "#92400E",
+      "secondary_foreground": "#FFFFFF",
+      "muted": "#44403C",
+      "muted_foreground": "#A8A29E",
+      "accent": "#78350F",
+      "accent_foreground": "#FEF3C7",
+      "border": "#44403C"
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Use subtle grain or paper textures on backgrounds to enhance the rustic feel.",
+    "borders": "Use double borders or slightly rounded corners (rounded-md) to mimic traditional signage.",
+    "shadows": "Soft, warm shadows (shadow-orange-900/10) instead of harsh black shadows.",
+    "gradients": "Avoid cold gradients. Use warm, amber-to-red gradients for hero overlays."
+  },
+  "layout": {
+    "spacing": "Generous. Use p-8 to p-16 for section padding. Gap-8 for grids.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid_strategy": "Bento Grid for variety. Mix wide spans (col-span-2) with standard cards."
+  },
+  "components": {
+    "buttons": "Pill-shaped or slightly rounded. Primary buttons should be Cider Gold/Amber. Secondary buttons should be outline with warm border.",
+    "cards": "Card components should have a subtle border and warm background. Hover effects should be 'lift' (-translate-y-1) and 'glow' (shadow-lg).",
+    "navigation": "Sticky header. Glassmorphism with a warm tint (bg-background/80 backdrop-blur-md).",
+    "inputs": "Warm border colors. Focus ring should be Amber/Gold."
+  },
+  "images": {
+    "hero": [
+      "https://images.unsplash.com/photo-1656759399138-e125641cc42d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxmcmllbmRzJTIwdG9hc3RpbmclMjBjaWRlciUyMHB1YnxlbnwwfHx8fDE3NzAyMDk5NDZ8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1701596061179-9c54d9a9eaa5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGNpZGVyJTIwYmFycmVscyUyMGNlbGxhcnxlbnwwfHx8fDE3NzAyMDk5NDN8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "apples": [
+      "https://images.unsplash.com/photo-1761558679575-68d10673ecdd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxydXN0aWMlMjBjaWRlciUyMGFwcGxlcyUyMG9yY2hhcmR8ZW58MHx8fHwxNzcwMjA5OTMyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1758917870924-b2d6eab2f0b8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwyfHxydXN0aWMlMjBjaWRlciUyMGFwcGxlcyUyMG9yY2hhcmR8ZW58MHx8fHwxNzcwMjA5OTMyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1722844031763-05d486e9aa1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHxydXN0aWMlMjBjaWRlciUyMGFwcGxlcyUyMG9yY2hhcmR8ZW58MHx8fHwxNzcwMjA5OTMyfDA&ixlib=rb-4.1.0&q=85"
+    ],
+    "curry": [
+      "https://images.unsplash.com/photo-1742197003471-fa7772f502cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBjdXJyeSUyMGRpc2hlcyUyMHJ1c3RpYyUyMHRhYmxlfGVufDB8fHx8MTc3MDIwOTkzOHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1767514579388-278d63566fd7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBjdXJyeSUyMGRpc2hlcyUyMHJ1c3RpYyUyMHRhYmxlfGVufDB8fHx8MTc3MDIwOTkzOHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1734330931856-77cdf1b5bba9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBjdXJyeSUyMGRpc2hlcyUyMHJ1c3RpYyUyMHRhYmxlfGVufDB8fHx8MTc3MDIwOTkzOHww&ixlib=rb-4.1.0&q=85"
+    ],
+    "making": [
+      "https://images.unsplash.com/photo-1731506884356-f95fd0eac7b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwyfHx0cmFkaXRpb25hbCUyMGNpZGVyJTIwYmFycmVscyUyMGNlbGxhcnxlbnwwfHx8fDE3NzAyMDk5NDN8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1669413541750-2a8de4b1df06?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwzfHx0cmFkaXRpb25hbCUyMGNpZGVyJTIwYmFycmVscyUyMGNlbGxhcnxlbnwwfHx8fDE3NzAyMDk5NDN8MA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "pages": {
+    "home": {
+      "sections": [
+        "Hero: Full width image of friends toasting or rustic pub. Headline: 'Where Somerset Apples Meet Indian Spice'.",
+        "Intro: Brief history of FHUCeD. 'Founded in Hampshire, Rooted in Tradition'.",
+        "Highlights: 3-column grid teasing Apple Varieties, Curry Guide, and Pairings.",
+        "CTA: 'Join the Union' (Newsletter signup)."
+      ]
+    },
+    "apple_varieties": {
+      "layout": "Bento Grid",
+      "content": "Cards for each apple variety (e.g., Kingston Black, Dabinett). Include tasting notes (tannins, acidity, sweetness) visualized with progress bars."
+    },
+    "cider_making": {
+      "layout": "Vertical Timeline or Step-by-Step",
+      "content": "Process from Orchard to Bottle. Use 'making' images. Text should be descriptive and educational."
+    },
+    "curry_guide": {
+      "layout": "Tabs by Region (North, South, East, West)",
+      "content": "Cards for dishes (e.g., Rogan Josh, Vindaloo). Include spice level indicators and key ingredients."
+    },
+    "pairings": {
+      "layout": "Split Screen or Alternating Rows",
+      "content": "Left: Cider, Right: Curry. 'Why it works' explanation in the middle. Use high-quality images of both."
+    },
+    "about": {
+      "layout": "Storytelling / Editorial",
+      "content": "Founders' story. 'The Hampshire Connection'. Mission statement. Photos of 'founders' (use generic rustic/pub people shots)."
+    },
+    "contact": {
+      "layout": "Simple Form + Map",
+      "content": "Contact form for inquiries. 'Visit our HQ' (fictional address in Hampshire)."
+    }
+  },
+  "universal_guidelines": [
+    "Do not use generic 'AI slop' designs. Be bold with typography and spacing.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Use 'sonner' for toasts.",
+    "Use 'lucide-react' for icons.",
+    "Respect the 'Rustic Pub' theme in all design decisions.",
+    "Ensure high contrast for accessibility, especially with the warm color palette."
+  ]
+}
