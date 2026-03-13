@@ -82,7 +82,7 @@ const Footer = () => {
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 mt-0.5 text-primary" />
                 <span className="text-sm text-secondary-foreground/80">
-                  The Old Pressing House<br />
+                  <br />
                   Wickham, Hampshire<br />
                   SO32 2PF
                 </span>
@@ -115,8 +115,8 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
+
 };
 
 export default Footer;
