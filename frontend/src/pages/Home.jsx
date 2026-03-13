@@ -5,50 +5,50 @@ import { Apple, ChefHat, Sparkles, Users, ArrowRight } from 'lucide-react';
 
 const Home = () => {
   const highlights = [
-    {
-      icon: Apple,
-      title: 'Apple Varieties',
-      description: 'Discover the classic Somerset and Hampshire cider apples that form the backbone of British craft cider.',
-      link: '/apples',
-      color: 'text-green-600',
-    },
-    {
-      icon: ChefHat,
-      title: 'Curry Guide',
-      description: 'From the creamy kormas of the North to the fiery vindaloos of Goa, explore India\'s regional curries.',
-      link: '/curries',
-      color: 'text-red-500',
-    },
-    {
-      icon: Sparkles,
-      title: 'Perfect Pairings',
-      description: 'The art and science of matching tannic ciders with aromatic spices. Trust us, it works.',
-      link: '/pairings',
-      color: 'text-amber-500',
-    },
-  ];
+  {
+    icon: Apple,
+    title: 'Apple Varieties',
+    description: 'Discover the classic Somerset and Hampshire cider apples that form the backbone of British craft cider.',
+    link: '/apples',
+    color: 'text-green-600'
+  },
+  {
+    icon: ChefHat,
+    title: 'Curry Guide',
+    description: 'From the creamy kormas of the North to the fiery vindaloos of Goa, explore India\'s regional curries.',
+    link: '/curries',
+    color: 'text-red-500'
+  },
+  {
+    icon: Sparkles,
+    title: 'Perfect Pairings',
+    description: 'The art and science of matching tannic ciders with aromatic spices. Trust us, it works.',
+    link: '/pairings',
+    color: 'text-amber-500'
+  }];
+
 
   const stats = [
-    { value: '47', label: 'Apple Varieties Catalogued' },
-    { value: '86', label: 'Curry Recipes Documented' },
-    { value: '234', label: 'Union Members' },
-    { value: '6', label: 'Years Running' },
-  ];
+  { value: '47', label: 'Apple Varieties Catalogued' },
+  { value: '86', label: 'Curry Recipes Documented' },
+  { value: '234', label: 'Union Members' },
+  { value: '6', label: 'Years Running' }];
+
 
   return (
     <div data-testid="home-page">
       {/* Hero Section */}
-      <section 
+      <section
         data-testid="hero-section"
-        className="relative min-h-[80vh] flex items-center justify-center overflow-hidden"
-      >
+        className="relative min-h-[80vh] flex items-center justify-center overflow-hidden">
+
         {/* Background Image */}
-        <div 
+        <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1656759399138-e125641cc42d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxmcmllbmRzJTIwdG9hc3RpbmclMjBjaWRlciUyMHB1YnxlbnwwfHx8fDE3NzAyMDk5NDZ8MA&ixlib=rb-4.1.0&q=85')`,
-          }}
-        />
+            backgroundImage: `url('https://images.unsplash.com/photo-1656759399138-e125641cc42d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxmcmllbmRzJTIwdG9hc3RpbmclMjBjaWRlciUyMHB1YnxlbnwwfHx8fDE3NzAyMDk5NDZ8MA&ixlib=rb-4.1.0&q=85')`
+          }} />
+
         {/* Warm Overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-secondary/70 via-secondary/50 to-background" />
         
@@ -70,24 +70,24 @@ const Home = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
-              asChild 
-              size="lg" 
+            <Button
+              asChild
+              size="lg"
               data-testid="explore-pairings-btn"
-              className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground"
-            >
+              className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground">
+
               <Link to="/pairings">
                 Explore Pairings
                 <ArrowRight className="w-4 h-4 ml-2" />
               </Link>
             </Button>
-            <Button 
-              asChild 
-              variant="outline" 
+            <Button
+              asChild
+              variant="outline"
               size="lg"
               data-testid="our-story-btn"
-              className="rounded-full border-white/30 text-white hover:bg-white/10"
-            >
+              className="rounded-full border-white/30 text-white hover:bg-white/10">
+
               <Link to="/about">Our Story</Link>
             </Button>
           </div>
@@ -98,12 +98,12 @@ const Home = () => {
       <section data-testid="stats-section" className="py-12 bg-muted">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center">
+            {stats.map((stat, index) =>
+            <div key={index} className="text-center">
                 <p className="text-3xl sm:text-4xl font-bold text-primary">{stat.value}</p>
                 <p className="text-sm text-muted-foreground mt-1">{stat.label}</p>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -118,16 +118,16 @@ const Home = () => {
                 Rooted in Tradition, Spiced with Adventure
               </h2>
               <div className="space-y-4 text-muted-foreground">
-                <p>
-                  It began, as many great British institutions do, in a pub. The Crown Inn, Wickham, 
-                  2019. A group of cider enthusiasts found themselves debating whether a particularly 
-                  tannic Kingston Black would pair better with a lamb rogan josh or a chicken tikka masala.
+                <p>It began, as many great British institutions do, in Peter's garage where cider may have been consumed..... A group of cider enthusiasts found themselves debating whether a particularly tannic Kingston Black would pair better with a lamb rogan josh or a chicken tikka masala.
+
+
+
                 </p>
-                <p>
-                  Three hours, four ciders, and two curries later, the Five Hides Union of Cider 
-                  Drinkers was born. The name honours the ancient Five Hides, a measurement of land 
-                  that once defined parishes in Hampshire — and also sounds rather amusing when 
-                  abbreviated.
+                <p>Three hours, four ciders, and many curries later, the Five Hides Union of Cider Drinkers was born. The name honours the ancient Five Hides, a measurement of land that once defined parishes in Hampshire — and also sounds rather amusing when abbreviated.
+
+
+
+
                 </p>
                 <p>
                   Today, FHUCeD brings together cider makers, curry lovers, and curious gourmands 
@@ -146,8 +146,8 @@ const Home = () => {
               <img
                 src="https://images.unsplash.com/photo-1701596061179-9c54d9a9eaa5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHx0cmFkaXRpb25hbCUyMGNpZGVyJTIwYmFycmVscyUyMGNlbGxhcnxlbnwwfHx8fDE3NzAyMDk5NDN8MA&ixlib=rb-4.1.0&q=85"
                 alt="Traditional cider cellar"
-                className="rounded-lg shadow-warm-lg"
-              />
+                className="rounded-lg shadow-warm-lg" />
+
               <div className="absolute -bottom-6 -left-6 bg-card p-4 rounded-lg shadow-warm border border-border">
                 <div className="flex items-center gap-3">
                   <Users className="w-8 h-8 text-primary" />
@@ -176,27 +176,27 @@ const Home = () => {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {highlights.map((item, index) => (
-              <Card 
-                key={index}
-                data-testid={`highlight-card-${index}`}
-                className="group bg-card border-border hover:shadow-warm-lg transition-all duration-300 hover:-translate-y-1"
-              >
+            {highlights.map((item, index) =>
+            <Card
+              key={index}
+              data-testid={`highlight-card-${index}`}
+              className="group bg-card border-border hover:shadow-warm-lg transition-all duration-300 hover:-translate-y-1">
+
                 <CardContent className="p-8">
                   <div className={`inline-flex p-3 rounded-lg bg-muted mb-4 ${item.color}`}>
                     <item.icon className="w-6 h-6" />
                   </div>
                   <h3 className="text-xl font-bold text-foreground mb-3">{item.title}</h3>
                   <p className="text-muted-foreground mb-6">{item.description}</p>
-                  <Link 
-                    to={item.link}
-                    className="inline-flex items-center text-primary font-medium group-hover:gap-2 transition-all"
-                  >
+                  <Link
+                  to={item.link}
+                  className="inline-flex items-center text-primary font-medium group-hover:gap-2 transition-all">
+
                     Explore <ArrowRight className="w-4 h-4 ml-1" />
                   </Link>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -225,19 +225,19 @@ const Home = () => {
               Whether you're a cider purist, a curry connoisseur, or simply curious about 
               unusual flavour combinations, there's a place for you at FHUCeD.
             </p>
-            <Button 
-              asChild 
-              size="lg" 
+            <Button
+              asChild
+              size="lg"
               data-testid="get-in-touch-btn"
-              className="rounded-full"
-            >
+              className="rounded-full">
+
               <Link to="/contact">Get in Touch</Link>
             </Button>
           </div>
         </div>
       </section>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Home;
